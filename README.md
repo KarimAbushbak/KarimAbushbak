@@ -1,96 +1,83 @@
-<h1 align="center">Hi, I'm Karim Abushbak 👋</h1>
-<h3 align="center">Data Analyst | Computer Systems Engineering Graduate</h3>
+<p align="center">
+  <img src="assets/banner.svg" alt="Karim Abushbak, Data Analyst" width="100%"/>
+</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Location-Surrey%2C%20BC-blue?style=flat-square" alt="Location"/>
-  <a href="https://www.linkedin.com/in/karim-abushbak-6269a1362"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:karimabushbak@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=39D353&center=true&vCenter=true&width=720&lines=Turning+messy+public+data+into+clear+decisions;SQL+%E2%80%A2+Python+%E2%80%A2+Power+BI+%E2%80%A2+Tableau;Open+to+Data+Analyst+roles+in+Vancouver" alt="Typing intro"/></a>
 </p>
 
----
-
-### 👋 About me
-
-I'm a Computer Systems Engineering graduate who turns messy, real-world data into decisions. I work across the full analysis pipeline — cleaning and joining raw datasets, writing SQL to answer specific questions, and building dashboards in Power BI and Tableau that people who aren't analysts can actually use.
-
-- 🔭 Currently a **Data Analyst at Telus International**, validating and reconciling AI response datasets for data quality
-- 🌱 Currently deepening my **Python for data analysis** skills (Coursera) and my **SQL/database** fundamentals
-- 🏙️ My side projects dig into public City of Vancouver data — property values, rents, and crime statistics
-- 💬 Ask me about SQL window functions, Power BI/Tableau dashboard design, or turning open data into a clean analysis
-- ⚡ Fun fact: I built a custom neighbourhood crosswalk by hand to reconcile two government datasets that couldn't agree on Vancouver's own neighbourhood boundaries
-
----
-
-### 🚀 Featured projects
-
-**[Vancouver's Affordability Gap](https://github.com/KarimAbushbak/vancouver-affordability-gap)** — Personal Data Analysis Project
-Cleaned and merged 1.5M+ City of Vancouver property records with CMHC rental survey data in Python (Pandas), building a custom neighbourhood crosswalk and an affordability divergence metric across 11 zones (2020–2025). Published an interactive Tableau dashboard with a diverging bar chart and click-to-filter action, surfacing a 28-point affordability gap between the fastest-diverging neighbourhoods.
-🔗 [Live Tableau dashboard](https://public.tableau.com/app/profile/karim.abushbak/viz/VancouversAffordabilityGap) · 📂 [Source & methodology](https://github.com/KarimAbushbak/vancouver-affordability-gap)
-
-**[Vancouver Crime & Public Safety](https://github.com/KarimAbushbak/vancouver-crime-safety)** — SQL + Power BI Analysis
-Built a PostgreSQL database from 926K+ Vancouver Police Department crime records joined to census population data via a custom neighbourhood crosswalk. Wrote CTE- and window-function-based SQL (`RANK`, `LAG`, partitioned `SUM`) to rank neighbourhoods by per-capita crime trend and isolate which crime type drove each trend — finding 2 of 22 neighbourhoods with rising per-capita crime against a citywide decline. Built a Power BI dashboard with cross-filtered trend and driver-breakdown visuals to explore the finding.
-📂 [Source & methodology](https://github.com/KarimAbushbak/vancouver-crime-safety)
-
----
-
-### 🛠️ Skills & tools
-
-**Data & Analytics**
-
-<p>
-<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white"/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/karim-abushbak-6269a1362"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:karimabushbak@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://public.tableau.com/app/profile/karim.abushbak"><img src="https://img.shields.io/badge/Tableau_Public-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau Public"/></a>
+  <a href="https://huggingface.co/karim323"><img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/></a>
+  <img src="https://komarev.com/ghpvc/?username=KarimAbushbak&color=39d353&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
 
-**Data collection & reporting**
+<br/>
 
-<p>
-<img src="https://img.shields.io/badge/KoboCollect-2E7D32?style=flat-square"/>
-<img src="https://img.shields.io/badge/ODK-2E7D32?style=flat-square"/>
-<img src="https://img.shields.io/badge/Google%20Forms-7248B9?style=flat-square&logo=googleforms&logoColor=white"/>
+<p align="center">
+  <img src="assets/about.svg" alt="About me: Data Analyst at TELUS International, working with BC and Vancouver open data" width="88%"/>
 </p>
 
-**Also comfortable with**
+## 🚀 Featured projects
 
-<p>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+<p align="center">
+  <a href="https://github.com/KarimAbushbak/vancouver-affordability-gap"><img src="assets/card-affordability.svg" width="49%" alt="Vancouver's Affordability Gap"/></a>
+  <a href="https://github.com/KarimAbushbak/vancouver-crime-safety"><img src="assets/card-crime.svg" width="49%" alt="Vancouver Crime and Safety"/></a>
+  <a href="https://github.com/KarimAbushbak/bc-surgical-wait-times"><img src="assets/card-surgical.svg" width="49%" alt="BC Surgical Wait Times"/></a>
+  <a href="https://github.com/KarimAbushbak/health_app"><img src="assets/card-health.svg" width="49%" alt="Healthcare Analytics Dashboard"/></a>
+  <a href="https://github.com/KarimAbushbak/ml-text-analysis-app"><img src="assets/card-linguasense.svg" width="49%" alt="LinguaSense NLP App"/></a>
+  <a href="https://github.com/KarimAbushbak/ucl-analytics-dashboard"><img src="assets/card-ucl.svg" width="49%" alt="Champions League Analytics"/></a>
 </p>
 
----
+<p align="center">
+  📊 <a href="https://public.tableau.com/app/profile/karim.abushbak/viz/VancouversAffordabilityGap/Dashboard1"><b>Try the live Tableau dashboard</b></a>
+  &nbsp;·&nbsp;
+  🤖 <a href="https://karim323-nlp-analysis-api.hf.space/docs"><b>Try the LinguaSense API</b></a>
+</p>
 
-### 🎓 Education & certifications
+<details>
+<summary><b>📱 Also built: Flutter and web apps</b></summary>
+<br/>
 
-**B.Sc. Computer Systems Engineering** — Al-Azhar University, Gaza (2021–2026), GPA 3.7
+[ShopZen](https://github.com/KarimAbushbak/ShopZen) · [Fitness Tracker](https://github.com/KarimAbushbak/Fitness_Tracker) · [Admin Dashboard](https://github.com/KarimAbushbak/admin_dashboard) · [Real Estate](https://github.com/KarimAbushbak/real_estate) · [Big Cart](https://github.com/KarimAbushbak/Big-Cart) · [Chatting App](https://github.com/KarimAbushbak/Chatting-App) · [Movies App](https://github.com/KarimAbushbak/Movies-App) · [Khabar News](https://github.com/KarimAbushbak/Khabar-News-App) · [Quiz App](https://github.com/KarimAbushbak/Quiz-App) · [Laravel To-do](https://github.com/KarimAbushbak/LaravelTodoList) · [URL Shortener](https://github.com/KarimAbushbak/Url_Shortner)
+
+</details>
+
+## 🛠️ Tech stack
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+  <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks"/>
+  <img src="https://img.shields.io/badge/Azure_Data_Factory-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure Data Factory"/>
+</p>
+
+<p align="center">
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,postgres,mysql,r,flutter,dart,fastapi,django,laravel,php,js,react,html,css,firebase,git,github&perline=17" alt="Programming tools"/></a>
+</p>
+
+## 🐍 Contribution snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KarimAbushbak/KarimAbushbak/output/github-snake-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/KarimAbushbak/KarimAbushbak/output/github-snake.svg" alt="Snake eating my contribution graph" width="100%"/>
+  </picture>
+</p>
+
+## 🎓 Education
+
+**B.Sc. Computer Systems Engineering** · Al-Azhar University, Gaza (2021 to 2026), GPA 3.7
 
 ICDL & MS Office · Google IT Support Fundamentals · Data Analysis with Python (Coursera, in progress) · R Programming (DataCamp) · Web Development (freeCodeCamp, W3Schools) · AI, NLP & LLM Training (Gaza Sky Geeks)
 
----
-
-### 🌐 Languages
-
-Arabic (Native) · English (Fluent) · French (Basic)
-
----
-
-### 📫 Let's connect
-
-<p>
-<a href="https://www.linkedin.com/in/karim-abushbak-6269a1362"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:karimabushbak@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>
+🌐 Arabic (native) · English (fluent) · French (basic)
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=KarimAbushbak&show_icons=true&theme=default&hide_border=true&count_private=true" alt="Karim's GitHub stats" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=KarimAbushbak&hide_border=true" alt="Karim's GitHub streak" height="165"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:39d353&height=110&section=footer" width="100%" alt=""/>
 </p>

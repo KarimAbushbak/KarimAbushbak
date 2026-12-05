@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="389" viewBox="0 0 1000 389">
+<style>
+.l{animation:in .35s ease-out both}
+@keyframes in{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+.cur{animation:blink 1s steps(1) infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
+</style>
+<rect x="1" y="1" width="998" height="387" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+<path d="M1 15 a14 14 0 0 1 14 -14 h970 a14 14 0 0 1 14 14 v29 h-998 z" fill="#161b22"/>
+<circle cx="28" cy="23" r="6.5" fill="#ff5f56"/>
+<circle cx="50" cy="23" r="6.5" fill="#ffbd2e"/>
+<circle cx="72" cy="23" r="6.5" fill="#27c93f"/>
+<text x="500.0" y="28" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="14" fill="#8b949e">karim@surrey: ~</text>
+<text class="l" style="animation-delay:0.25s" x="28" y="74" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="16"><tspan fill="#39d353">karim@surrey</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">whoami</tspan></text>
+<text class="l" style="animation-delay:0.70s" x="28" y="101" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="16" fill="#c9d1d9">Karim Abushbak, Data Analyst and Computer Systems Engineering grad</text>
+<text class="l" style="animation-delay:1.15s" x="28" y="128" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="16"><tspan fill="#39d353">karim@surrey</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">cat now.txt</tspan></text>
+<text class="l" style="animation-delay:1.60s" x="28" y="155" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="16" fill="#c9d1d9">→ Data Analyst @ TELUS International, keeping AI response data clean</text>
+<text class="l" style="animation-delay:2.05s" x="28" y="182" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="16" fill="#c9d1d9">→ Digging into BC and Vancouver open data: housing, crime, health care</text>
+<text class="l" style="animation-delay:2.50s" x="28" y="209" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="16" fill="#c9d1d9">→ Leveling up: advanced SQL and Python for data analysis</text>
+<text class="l" style="animation-delay:2.95s" x="28" y="236" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="16"><tspan fill="#39d353">karim@surrey</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">cat ask_me_about.txt</tspan></text>
+<text class="l" style="animation-delay:3.40s" x="28" y="263" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="16" fill="#c9d1d9">SQL window functions · Power BI and Tableau design · messy open data</text>
+<text class="l" style="animation-delay:3.85s" x="28" y="290" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="16"><tspan fill="#39d353">karim@surrey</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">cat fun_fact.txt</tspan></text>
+<text class="l" style="animation-delay:4.30s" x="28" y="317" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="16" fill="#c9d1d9">I hand-built a crosswalk so two government datasets could agree on Vancouver&#x27;s map</text>
+<text class="l" style="animation-delay:4.75s" x="28" y="344" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="16"><tspan fill="#39d353">karim@surrey</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#8b949e">$ </tspan></text>
+<rect class="cur" x="169" y="329" width="10" height="19" fill="#39d353"/>
+</svg>
